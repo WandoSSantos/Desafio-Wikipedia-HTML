@@ -1,0 +1,113 @@
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #f3f6fb 0%, #e9ecef 100%);
+    color: #222;
+}
+
+ul { list-style: none; padding-left: 5px; }
+a { color: #2d6a4f; text-decoration: none; transition: color 0.2s; }
+a:hover { color: #1b4332; text-decoration: underline; }
+
+.bar {
+    background: #fff;
+    padding: 1.2rem 2rem;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px #0001;
+}
+
+.logo img {
+    border-radius: 50%;
+    box-shadow: 0 2px 8px #0002;
+}
+
+.content {
+    max-width: 1200px;
+    margin: 2rem auto;
+    display: grid;
+    gap: 2.5rem;
+    grid-template-areas: "sidebar main anchors";
+    grid-template-columns: minmax(0,15rem) minmax(0,2.5fr) minmax(0,15rem);
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px #0001;
+    padding: 2rem 1.5rem;
+}
+
+.sidebar {
+    border-right: 1px solid #e0e0e0;
+    padding-right: 1rem;
+}
+.sidebar h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+.sidebar ul li {
+    margin-bottom: 0.7rem;
+}
+
+.main article {
+    padding: 0 1rem;
+}
+.main h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1.2rem;
+}
+.main h2 {
+    color: #2d6a4f;
+    margin-top: 2rem;
+}
+.main p {
+    font-size: 1.08rem;
+    line-height: 1.7;
+}
+
+.anchors {
+    border-left: 1px solid #e0e0e0;
+    padding-left: 1rem;
+}
+.anchors h2 {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+.anchors ul li {
+    margin-bottom: 0.7rem;
+}
+
+figure {
+    text-align: center;
+    margin: 2rem 0;
+}
+figcaption {
+    color: #555;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+}
+
+.footer {
+    min-height: 60px;
+    border-top: 1px solid #e0e0e0;
+    background: #fff;
+    border-radius: 0 0 18px 18px;
+    box-shadow: 0 -2px 8px #0001;
+    margin-top: 2rem;
+    padding: 1rem 0;
+}
+
+@media (max-width: 900px) {
+    .content {
+        grid-template-areas: "main" "sidebar" "anchors";
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1rem;
+    }
+    .sidebar, .anchors {
+        border: none;
+        padding: 0;
+    }
+}
